@@ -1,0 +1,20 @@
+
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+
+# Environment files
+.env
+.env.*
+
+# Keep example configuration tracked
+!.env.example
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
