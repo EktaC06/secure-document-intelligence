@@ -1,20 +1,41 @@
-
 # Python
 __pycache__/
-*.pyc
+*.py[cod]
 
 # Virtual environments
 venv/
 .venv/
+backend/venv/
+backend/.venv/
 
 # Environment files
 .env
 .env.*
-
-# Keep example configuration tracked
 !.env.example
+backend/.env
+backend/.env.*
+!backend/.env.example
 
-# Testing
+# Testing and coverage
 .pytest_cache/
 .coverage
 htmlcov/
+.mypy_cache/
+
+# Local storage and uploads
+storage/
+backend/storage/
+uploads/
+backend/uploads/
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE
+.vscode/
+.idea/
+
+# Local test documents
+backend/test_files/
